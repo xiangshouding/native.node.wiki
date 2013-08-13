@@ -5,7 +5,7 @@
 + Windows下能否用cygwin来编译node扩展?
 + node native插件开发资料
 
-##node native插件的稳定性
+###node native插件的稳定性
 为了减少安装困难，所以需要提供编译好的二进制包。经过测试，node native插件的稳定性比较差，不同node版本下可能需要编译当前这个版本的插件，这给维护带来了很大障碍，经过对0.8.0以上版本做测试，某些版本下编译的native插件是可以通用的，对照如下；
 
 
@@ -21,7 +21,7 @@
 
 只需要在`0.8.0`，`0.9.9`两个版本下编译后，就可以满足绝大多数情况了。
 
-##node-gyp
+###node-gyp
 
 [node-gyp](https://github.com/TooTallNate/node-gyp) 开发native必备工具，也是npm编译native插件必备工具。
 
@@ -30,7 +30,7 @@
 + 编译特定node版本下的扩展（不想安装这个版本的node），执行命令`node-gyp rebuild --target=0.8.25`，加--target=`<node version>`参数就可以了
 + 想静态编译库？这个只需要在library填上这个库的.a文件（静态文件）即可。
 
-```json
+```javascript
 {
     'targets': [{
 
@@ -74,7 +74,7 @@
 }
 ```
 
-##Widnows下能否用cygwin来编译node扩展?
+###Widnows下能否用cygwin来编译node扩展?
 有时候你也许会引用一些C99写的库，这时候在VS下就悲剧了，VS现在不支持以及将来也不会支持C99。同样我也遇到了这样的问题，我尝试想用cygwin提供的gcc编译，但是考虑良久后发现编译成功了也不行。
 
 + 需要用cygwin编译node，这使得丧失了通用性
@@ -82,6 +82,6 @@
 
 因此，遇到这样的问题可以尝试用C++改写C99的代码 ^_^
 
-##node native插件开发资料
+###node native插件开发资料
 
 + [https://github.com/kkaefer/node-cpp-modules]()
