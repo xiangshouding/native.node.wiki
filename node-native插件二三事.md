@@ -1,5 +1,3 @@
-#node native plugin二三事
-
 最近由于项目需要，开发了两个node native插件，开发过程中遇到了很多问题，在此记录下来。
 
 + node native插件的稳定性
