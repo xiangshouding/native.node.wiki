@@ -21,6 +21,8 @@
 
 只需要在`0.8.0`，`0.9.9`两个版本下编译后，就可以满足绝大多数情况了。
 
+**此兼容性和v8版本有关系，也可按照v8版本进行编译**
+
 ###node-gyp
 
 [node-gyp](https://github.com/TooTallNate/node-gyp) 开发native必备工具，也是npm编译native插件必备工具。
