@@ -1,0 +1,2 @@
+- `nan.h`  https://github.com/rvagg/nan
+- `swig`  http://swig.org
